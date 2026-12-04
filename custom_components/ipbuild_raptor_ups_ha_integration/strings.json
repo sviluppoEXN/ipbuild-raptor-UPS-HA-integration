@@ -1,15 +1,16 @@
 {
   "config": {
+    "flow_title": "{name}",
     "step": {
       "user": {
-        "title": "RAPTOR UPS",
-        "description": "Il gateway viene rilevato automaticamente in rete, non serve inserire nulla."
+        "title": "Raptor-UPS",
+        "description": "The gateway is discovered automatically on the network, nothing to enter."
       }
     },
     "abort": {
-      "auto_discovery": "Il gateway viene aggiunto automaticamente appena compare in rete. Accendilo e collegalo alla stessa rete di Home Assistant.",
-      "cannot_connect": "Gateway trovato ma non risponde all'API /api/info.",
-      "already_configured": "Questo gateway è già configurato."
+      "already_configured": "Device already configured (address updated)",
+      "cannot_connect": "Gateway found but it does not respond",
+      "auto_discovery": "No need to add it manually: power on the gateway and Raptor-UPS is added automatically."
     }
   }
 }

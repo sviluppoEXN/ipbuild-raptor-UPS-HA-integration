@@ -1,4 +1,4 @@
 {
-  "name": "ipbuild-raptor-UPS-HA-integration",
-  "homeassistant": "2024.4.0"
+  "name": "Raptor-UPS",
+  "homeassistant": "2025.1.0"
 }
