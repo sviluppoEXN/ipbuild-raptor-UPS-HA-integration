@@ -71,7 +71,7 @@ class RaptorUpsConfigFlow(ConfigFlow, domain=DOMAIN):
             title=info.get("name") or mdns_name,
             data={
                 CONF_HOST: host,
-                CONF_SERIAL: info.get("serial"),
+                CONF_SERIAL: unique_id,
                 CONF_CFG_REV: info.get("cfg_rev"),
                 CONF_ENT_SCHEMA: info.get("ent_schema", ENT_SCHEMA),
             },

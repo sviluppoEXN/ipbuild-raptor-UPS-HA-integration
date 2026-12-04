@@ -1,6 +1,6 @@
 {
-  "domain": "ipbuild_raptor_ups_ha_integration",
-  "name": "ipbuild-raptor-UPS-HA-integration",
+  "domain": "raptor_ups",
+  "name": "Raptor-UPS",
   "codeowners": [
     "@cbartoletti"
   ],
@@ -10,7 +10,7 @@
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/sviluppoEXN/ipbuild-raptor-UPS-HA-integration/issues",
   "requirements": [],
-  "version": "1.0.1",
+  "version": "1.0.2",
   "zeroconf": [
     "_apcups._tcp.local."
   ]
