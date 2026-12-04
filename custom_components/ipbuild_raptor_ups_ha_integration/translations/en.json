@@ -1,0 +1,10 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "abort": {
+      "already_configured": "Device already configured (address updated)",
+      "cannot_connect": "Gateway found but not responding",
+      "auto_discovery": "No manual setup needed: power on the gateway and Raptor-UPS is added automatically."
+    }
+  }
+}
