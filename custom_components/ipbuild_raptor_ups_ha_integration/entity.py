@@ -32,11 +32,10 @@ class RaptorEntity(CoordinatorEntity[RaptorCoordinator]):
             self._attr_entity_category = EntityCategory.DIAGNOSTIC
         self._attr_entity_registry_enabled_default = bool(desc.get("enabled", True))
 
-        manufacturer, model, serial_number = coordinator.device_identity()
-        # La versione firmware del gateway non e' nel device: e' l'entita' diagnostica FIRMWARE
+        manufacturer, model, serial_number, hw_version = coordinator.device_identity()
         self._attr_device_info = DeviceInfo(
             identifiers={(DOMAIN, serial)},
-            name=f"ipbuild\u00ae Raptor UPS",
+            name="ipbuild\u00ae Raptor UPS",
             manufacturer=manufacturer,
             model=model,
             hw_version=hw_version,
