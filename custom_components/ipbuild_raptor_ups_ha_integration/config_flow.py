@@ -68,7 +68,7 @@ class RaptorUpsConfigFlow(ConfigFlow, domain=DOMAIN):
         self._abort_if_unique_id_configured(updates={CONF_HOST: host})
 
         return self.async_create_entry(
-            title=info.get("name") or mdns_name,
+            title="ipbuild\u00ae Raptor UPS",
             data={
                 CONF_HOST: host,
                 CONF_SERIAL: unique_id,
