@@ -49,7 +49,9 @@ class RaptorCoordinator(DataUpdateCoordinator[dict[str, Any]]):
         return (
             self.value("PRODUTTORE") or "ipbuild",
             self.value("MODELLO") or self.info.get("model"),
+            self.value("HARDWARE") or "v001",
             self.value("SERIALE"),
+
         )
 
     async def _async_update_data(self) -> dict[str, Any]:

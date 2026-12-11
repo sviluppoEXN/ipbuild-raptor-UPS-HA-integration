@@ -36,9 +36,10 @@ class RaptorEntity(CoordinatorEntity[RaptorCoordinator]):
         # La versione firmware del gateway non e' nel device: e' l'entita' diagnostica FIRMWARE
         self._attr_device_info = DeviceInfo(
             identifiers={(DOMAIN, serial)},
-            name=f"Raptor-UPS {serial}",
+            name=f"ipbuild\u00ae Raptor UPS",
             manufacturer=manufacturer,
             model=model,
+            hw_version=hw_version,
             serial_number=serial_number,
             configuration_url=f"http://{entry.data['host']}/",
         )
