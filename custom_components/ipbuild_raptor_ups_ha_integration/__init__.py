@@ -7,7 +7,7 @@ from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers import entity_registry as er
 
-from .const import CONF_CFG_REV, CONF_ENT_SCHEMA, DOMAIN, ENT_SCHEMA
+from .const import CONF_CFG_REV, CONF_ENT_SCHEMA, DEVICE_TITLE, DOMAIN, ENT_SCHEMA
 from .coordinator import RaptorCoordinator
 
 _LOGGER = logging.getLogger(__name__)
@@ -46,9 +46,8 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     coordinator.watch_rev = True
     hass.data.setdefault(DOMAIN, {})[entry.entry_id] = coordinator
     await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
-    TITLE = "ipbuild\u00ae Raptor UPS"
-    if entry.title != TITLE:
-        hass.config_entries.async_update_entry(entry, title=TITLE)
+    if entry.title != DEVICE_TITLE:
+        hass.config_entries.async_update_entry(entry, title=DEVICE_TITLE)
     return True
 
 

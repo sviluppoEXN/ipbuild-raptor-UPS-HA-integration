@@ -2,7 +2,7 @@
   "domain": "ipbuild_raptor_ups_ha_integration",
   "name": "Raptor-UPS",
   "codeowners": [
-    "@sviluppoEXN"
+    "EXN"
   ],
   "config_flow": true,
   "documentation": "https://github.com/sviluppoEXN/ipbuild-raptor-UPS-HA-integration",

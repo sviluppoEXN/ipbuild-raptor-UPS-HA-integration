@@ -7,7 +7,7 @@ from homeassistant.const import EntityCategory
 from homeassistant.helpers.device_registry import DeviceInfo
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
-from .const import CONF_CFG_REV, CONF_SERIAL, DOMAIN
+from .const import CONF_CFG_REV, CONF_SERIAL, DEVICE_TITLE, DOMAIN
 from .coordinator import RaptorCoordinator
 
 
@@ -35,7 +35,7 @@ class RaptorEntity(CoordinatorEntity[RaptorCoordinator]):
         manufacturer, model, hw_version, serial_number = coordinator.device_identity()
         self._attr_device_info = DeviceInfo(
             identifiers={(DOMAIN, serial)},
-            name="ipbuild\u00ae Raptor UPS",
+            name=DEVICE_TITLE,
             manufacturer=manufacturer,
             model=model,
             hw_version=hw_version,

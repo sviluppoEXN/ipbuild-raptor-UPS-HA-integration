@@ -15,13 +15,18 @@ from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.helpers.service_info.zeroconf import ZeroconfServiceInfo
 
 from .api import RaptorApiError, async_get_info
-from .const import CONF_CFG_REV, CONF_ENT_SCHEMA, CONF_SERIAL, DOMAIN, ENT_SCHEMA
+from .const import (
+    CONF_CFG_REV,
+    CONF_ENT_SCHEMA,
+    CONF_SERIAL,
+    DEVICE_TITLE,
+    DOMAIN,
+    ENT_SCHEMA,
+    INFO_RETRIES,
+    INFO_RETRY_DELAY,
+)
 
 _LOGGER = logging.getLogger(__name__)
-
-# Il gateway annuncia l'mDNS prima che il server HTTP sia pronto: si riprova qualche volta
-INFO_RETRIES = 6
-INFO_RETRY_DELAY = 3  # secondi
 
 
 class RaptorUpsConfigFlow(ConfigFlow, domain=DOMAIN):
@@ -68,7 +73,7 @@ class RaptorUpsConfigFlow(ConfigFlow, domain=DOMAIN):
         self._abort_if_unique_id_configured(updates={CONF_HOST: host})
 
         return self.async_create_entry(
-            title="ipbuild\u00ae Raptor UPS",
+            title=DEVICE_TITLE,
             data={
                 CONF_HOST: host,
                 CONF_SERIAL: unique_id,
