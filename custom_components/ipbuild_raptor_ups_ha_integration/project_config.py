@@ -34,7 +34,7 @@ DEFAULT_HW_VERSION = "v001"
 # ----------------------------------------------------------------------------
 GITHUB_OWNER = "sviluppoEXN"
 GITHUB_REPO = "ipbuild-raptor-UPS-HA-integration"
-CODEOWNERS = ["EXN"]
+CODEOWNERS = ["@sviluppoEXN"]
 
 # ----------------------------------------------------------------------------
 # HOME ASSISTANT / RETE
