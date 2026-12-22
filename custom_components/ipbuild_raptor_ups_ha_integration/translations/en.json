@@ -3,7 +3,7 @@
     "flow_title": "{name}",
     "step": {
       "user": {
-        "title": "Raptor-UPS",
+        "title": "Raptor UPS Tools",
         "description": "The gateway is discovered automatically on the network, nothing to enter."
       }
     },

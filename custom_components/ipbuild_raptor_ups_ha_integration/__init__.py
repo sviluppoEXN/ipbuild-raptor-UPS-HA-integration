@@ -1,4 +1,4 @@
-"""Integrazione ipbuild-raptor-UPS-HA-integration (gateway USB HID, modalita' nDNS / zeroconf)."""
+"""Integrazione ipbuild-raptor-ups-ha-integration (gateway USB HID, modalita' nDNS / zeroconf)."""
 from __future__ import annotations
 
 import logging

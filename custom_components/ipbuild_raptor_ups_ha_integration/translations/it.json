@@ -3,7 +3,7 @@
     "flow_title": "{name}",
     "step": {
       "user": {
-        "title": "Raptor-UPS",
+        "title": "Raptor UPS Tools",
         "description": "Il gateway viene rilevato automaticamente in rete, non serve inserire nulla."
       }
     },
