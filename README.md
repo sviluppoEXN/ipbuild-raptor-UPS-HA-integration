@@ -4,7 +4,7 @@ Integrazione Home Assistant per il gateway **Raptor-UPS** (modalità nDNS / zero
 Espone tutte le entità della discovery MQTT del firmware: stato UPS, tensioni, carico, carica batteria,
 tempo rimanente, tempi in batteria, commutazioni, rete presente, WiFi e informazioni dell'UPS.
 
-[![Apri Home Assistant e aggiungi il repository a HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=sviluppoEXN&repository=ipbuild-raptor-UPS-HA-integration&category=integration)
+[![Apri Home Assistant e aggiungi il repository a HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=sviluppoEXN&repository=ipbuild-raptor-ups-ha-integration&category=integration)
 
 ## Requisiti
 - Home Assistant 2025.1.0 o successivo.
