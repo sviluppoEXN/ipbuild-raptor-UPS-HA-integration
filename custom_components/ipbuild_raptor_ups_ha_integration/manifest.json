@@ -1,7 +1,7 @@
 {
   "domain": "ipbuild_raptor_ups_ha_integration",
   "name": "Raptor UPS Tools",
-  "categories": ["energy.backup_power"],
+  "categories": ["computers_network.monitoring", "energy.backup_power"],
   "codeowners": [
     "@sviluppoEXN"
   ],
@@ -11,7 +11,7 @@
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/sviluppoEXN/ipbuild-raptor-ups-ha-integration/issues",
   "requirements": [],
-  "version": "1.0.12",
+  "version": "1.0.13",
   "zeroconf": [
     "_apcups._tcp.local."
   ]
