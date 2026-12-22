@@ -33,7 +33,7 @@ DEFAULT_HW_VERSION = "v001"
 # REPOSITORY / AUTORE
 # ----------------------------------------------------------------------------
 GITHUB_OWNER = "sviluppoEXN"
-GITHUB_REPO = "ipbuild-raptor-UPS-HA-integration"
+GITHUB_REPO = "ipbuild-raptor-ups-ha-integration"
 CODEOWNERS = ["@sviluppoEXN"]
 
 # ----------------------------------------------------------------------------
